@@ -1,0 +1,1121 @@
+# depslib dependency file v1.0
+1584205420 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\main.cpp
+	<iostream>
+
+1761703796 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clsdetallepedido.cpp
+	<iostream>
+
+1761686000 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1761685205 c:\users\alexi\desktop\proyecto program2\casadecomidas\clsfecha.h
+
+1761699883 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+
+1761696526 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1761696531 c:\users\alexi\desktop\proyecto program2\casadecomidas\clsdireccion.h
+
+1761695124 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clscliente.cpp
+	<iostream>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1761688501 c:\users\alexi\desktop\proyecto program2\casadecomidas\clscliente.h
+
+1761696583 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\cargarcadena.cpp
+	<iostream>
+
+1761694781 c:\users\alexi\desktop\proyecto program2\casadecomidas\cargarcadena.h
+
+1761699614 c:\users\alexi\desktop\proyecto program2\casadecomidas\clspedido.h
+	"clsFecha.h"
+
+1761740244 source:c:\users\alexi\desktop\proyecto program2\casadecomidas\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+
+1761738680 c:\users\alexi\desktop\proyecto program2\casadecomidas\clsproducto.h
+
+1762720033 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clscliente.cpp
+	<iostream>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+
+1762544250 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clscliente.h
+	"clsFecha.h"
+
+1761696531 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsdireccion.h
+
+1762721807 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1761696526 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1762718958 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1762718263 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsfecha.h
+
+1761740244 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+
+1761738680 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsproducto.h
+
+1762720329 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+
+1762722468 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1762721995 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+
+1761740378 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clsdetallepedido.h
+
+1762542407 source:c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+
+1761743769 c:\users\pc\downloads\proyecto program2\proyecto program2\casadecomidas\clspedido.h
+	"clsFecha.h"
+
+1763486333 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+
+1762902441 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1762718263 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsfecha.h
+
+1763485199 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsdetallepedido.h
+	"clsFecha.h"
+
+1763124929 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+
+1761696531 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsdireccion.h
+
+1763485896 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1763485350 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1761696526 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1762718958 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763133895 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1762903777 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clspedido.h
+	"clsFecha.h"
+
+1763487072 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+
+1763485896 c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\clsproducto.h
+
+1763122906 source:c:\users\pc\downloads\proyecto program 2 9-11-25\proyecto program2\casadecomidas\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+
+1763552018 source:c:\users\admin\downloads\casadecomidas\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1762902441 c:\users\admin\downloads\casadecomidas\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1762718263 c:\users\admin\downloads\casadecomidas\clsfecha.h
+
+1761696531 c:\users\admin\downloads\casadecomidas\clsdireccion.h
+
+1763485199 c:\users\admin\downloads\casadecomidas\clsdetallepedido.h
+	"clsFecha.h"
+
+1763485896 c:\users\admin\downloads\casadecomidas\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1763485896 c:\users\admin\downloads\casadecomidas\clsproducto.h
+
+1762903777 c:\users\admin\downloads\casadecomidas\clspedido.h
+	"clsFecha.h"
+
+1763550521 source:c:\users\admin\downloads\casadecomidas\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1763485350 source:c:\users\admin\downloads\casadecomidas\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1761696526 source:c:\users\admin\downloads\casadecomidas\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1762718958 source:c:\users\admin\downloads\casadecomidas\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763133895 source:c:\users\admin\downloads\casadecomidas\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763487072 source:c:\users\admin\downloads\casadecomidas\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+
+1763122906 source:c:\users\admin\downloads\casadecomidas\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+
+1763551492 c:\users\admin\downloads\casadecomidas\verificaciones.h
+
+1763551936 source:c:\users\admin\downloads\casadecomidas\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+
+1763563808 source:c:\users\admin\desktop\casadecomidas\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1762902441 c:\users\admin\desktop\casadecomidas\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1762718263 c:\users\admin\desktop\casadecomidas\clsfecha.h
+
+1761696531 c:\users\admin\desktop\casadecomidas\clsdireccion.h
+
+1763485199 c:\users\admin\desktop\casadecomidas\clsdetallepedido.h
+	"clsFecha.h"
+
+1763485896 c:\users\admin\desktop\casadecomidas\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1763485896 c:\users\admin\desktop\casadecomidas\clsproducto.h
+
+1762903777 c:\users\admin\desktop\casadecomidas\clspedido.h
+	"clsFecha.h"
+
+1763560246 c:\users\admin\desktop\casadecomidas\verificaciones.h
+
+1763550521 source:c:\users\admin\desktop\casadecomidas\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1763485350 source:c:\users\admin\desktop\casadecomidas\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1761696526 source:c:\users\admin\desktop\casadecomidas\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1762718958 source:c:\users\admin\desktop\casadecomidas\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763133895 source:c:\users\admin\desktop\casadecomidas\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763560878 source:c:\users\admin\desktop\casadecomidas\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1763122906 source:c:\users\admin\desktop\casadecomidas\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+
+1763560246 source:c:\users\admin\desktop\casadecomidas\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1763550521 source:c:\users\admin\desktop\casadecomidasuli\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1762902441 c:\users\admin\desktop\casadecomidasuli\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1762718263 c:\users\admin\desktop\casadecomidasuli\clsfecha.h
+
+1761696531 c:\users\admin\desktop\casadecomidasuli\clsdireccion.h
+
+1763580969 c:\users\admin\desktop\casadecomidasuli\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1763581164 c:\users\admin\desktop\casadecomidasuli\clsdetallepedido.h
+	"clsFecha.h"
+
+1763560246 c:\users\admin\desktop\casadecomidasuli\verificaciones.h
+
+1763581164 source:c:\users\admin\desktop\casadecomidasuli\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1762903777 c:\users\admin\desktop\casadecomidasuli\clspedido.h
+	"clsFecha.h"
+
+1763485896 c:\users\admin\desktop\casadecomidasuli\clsproducto.h
+
+1761696526 source:c:\users\admin\desktop\casadecomidasuli\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1762718958 source:c:\users\admin\desktop\casadecomidasuli\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763133895 source:c:\users\admin\desktop\casadecomidasuli\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763560878 source:c:\users\admin\desktop\casadecomidasuli\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1763122906 source:c:\users\admin\desktop\casadecomidasuli\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+
+1763560246 source:c:\users\admin\desktop\casadecomidasuli\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1763580969 source:c:\users\admin\desktop\casadecomidasuli\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1763629859 source:c:\users\admin\desktop\prograv3\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1762902441 c:\users\admin\desktop\prograv3\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1763612970 c:\users\admin\desktop\prograv3\clsfecha.h
+
+1761696531 c:\users\admin\desktop\prograv3\clsdireccion.h
+
+1763619513 c:\users\admin\desktop\prograv3\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1763606740 c:\users\admin\desktop\prograv3\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763629859 c:\users\admin\desktop\prograv3\clsproducto.h
+
+1763560246 c:\users\admin\desktop\prograv3\verificaciones.h
+
+1763629860 source:c:\users\admin\desktop\prograv3\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1762903777 c:\users\admin\desktop\prograv3\clspedido.h
+	"clsFecha.h"
+
+1761696526 source:c:\users\admin\desktop\prograv3\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1763612972 source:c:\users\admin\desktop\prograv3\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763629859 source:c:\users\admin\desktop\prograv3\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763629860 source:c:\users\admin\desktop\prograv3\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1763624373 source:c:\users\admin\desktop\prograv3\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+
+1763629859 source:c:\users\admin\desktop\prograv3\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1763630006 source:c:\users\admin\desktop\prograv3\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1763629859 source:c:\users\admin\desktop\progravfinal\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1762902441 c:\users\admin\desktop\progravfinal\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1763612970 c:\users\admin\desktop\progravfinal\clsfecha.h
+
+1761696531 c:\users\admin\desktop\progravfinal\clsdireccion.h
+
+1763619513 c:\users\admin\desktop\progravfinal\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1763606740 c:\users\admin\desktop\progravfinal\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763629859 c:\users\admin\desktop\progravfinal\clsproducto.h
+
+1763560246 c:\users\admin\desktop\progravfinal\verificaciones.h
+
+1763629860 source:c:\users\admin\desktop\progravfinal\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1762903777 c:\users\admin\desktop\progravfinal\clspedido.h
+	"clsFecha.h"
+
+1761696526 source:c:\users\admin\desktop\progravfinal\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1763612972 source:c:\users\admin\desktop\progravfinal\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763629859 source:c:\users\admin\desktop\progravfinal\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763629860 source:c:\users\admin\desktop\progravfinal\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1763624373 source:c:\users\admin\desktop\progravfinal\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+
+1763629859 source:c:\users\admin\desktop\progravfinal\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1763639299 source:c:\users\alexi\desktop\progravfinal\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1763641833 c:\users\alexi\desktop\progravfinal\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1763612970 c:\users\alexi\desktop\progravfinal\clsfecha.h
+
+1761696531 c:\users\alexi\desktop\progravfinal\clsdireccion.h
+
+1763606740 c:\users\alexi\desktop\progravfinal\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763619513 c:\users\alexi\desktop\progravfinal\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1763629859 c:\users\alexi\desktop\progravfinal\clsproducto.h
+
+1762903777 c:\users\alexi\desktop\progravfinal\clspedido.h
+	"clsFecha.h"
+
+1763560246 c:\users\alexi\desktop\progravfinal\verificaciones.h
+
+1763640865 source:c:\users\alexi\desktop\progravfinal\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1763629860 source:c:\users\alexi\desktop\progravfinal\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1761696526 source:c:\users\alexi\desktop\progravfinal\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1763612972 source:c:\users\alexi\desktop\progravfinal\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1763629859 source:c:\users\alexi\desktop\progravfinal\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1763629860 source:c:\users\alexi\desktop\progravfinal\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1763624373 source:c:\users\alexi\desktop\progravfinal\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+
+1763629859 source:c:\users\alexi\desktop\progravfinal\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1764294246 source:c:\users\pc\onedrive\escritorio\progravfinal\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1764290602 c:\users\pc\onedrive\escritorio\progravfinal\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\clsfecha.h
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\clsdireccion.h
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1764291365 c:\users\pc\onedrive\escritorio\progravfinal\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\clsproducto.h
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\clspedido.h
+	"clsFecha.h"
+
+1764290264 c:\users\pc\onedrive\escritorio\progravfinal\verificaciones.h
+
+1764294258 source:c:\users\pc\onedrive\escritorio\progravfinal\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1764291423 source:c:\users\pc\onedrive\escritorio\progravfinal\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+	"Submenus.h"
+
+1764290264 source:c:\users\pc\onedrive\escritorio\progravfinal\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1764291626 c:\users\pc\onedrive\escritorio\progravfinal\submenus.h
+
+1764294142 source:c:\users\pc\onedrive\escritorio\progravfinal\submenus.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+
+1764294111 source:c:\users\pc\onedrive\escritorio\progravfinal\archivoclases.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+
+1764294246 c:\users\pc\onedrive\escritorio\progravfinal\archivoclases.h
+	<string>
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1764426507 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivoclases.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+
+1764426507 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\verificaciones.h
+
+1764464417 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1764426507 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsfecha.h
+
+1764465045 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsdireccion.h
+
+1764808824 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsproducto.h
+
+1764812686 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1764898612 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\submenus.h
+
+1764898676 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1764812183 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clspedido.h
+	"clsFecha.h"
+
+1764426507 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivoclases.h
+	<string>
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1764898168 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1764467575 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+	"ArchivoClientes.h"
+
+1765236301 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+	"cargarCadena.h"
+	"ArchivoPedido.h"
+	"Submenus.h"
+
+1764808824 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1764808824 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1765026151 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1764808824 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1764426507 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+	"Submenus.h"
+
+1764806542 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\submenus.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+	"ArchivoClientes.h"
+
+1764426507 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1764638803 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivoclientes.cpp
+	<iostream>
+	"ArchivoClientes.h"
+
+1764638499 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivoclientes.h
+	"clsCliente.h"
+
+1765234572 source:c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivopedido.cpp
+	<iostream>
+	"ArchivoPedido.h"
+
+1765233524 c:\users\alexi\downloads\27-11-2025 casacomidas\progravfinal\archivopedido.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivoclases.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\verificaciones.h
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clscliente.h
+	"clsFecha.h"
+	"clsDireccion.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsfecha.h
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsdireccion.h
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsproducto.h
+
+1765239100 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsdetallepedido.h
+	"clsFecha.h"
+	"clsCliente.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\submenus.h
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\cargarcadena.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clspedido.h
+	"clsFecha.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivoclases.h
+	<string>
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivoclientes.cpp
+	<iostream>
+	"ArchivoClientes.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivoclientes.h
+	"clsCliente.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivopedido.cpp
+	<iostream>
+	"ArchivoPedido.h"
+
+1765236859 c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\archivopedido.h
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\cargarcadena.cpp
+	<iostream>
+	"clsCliente.h"
+	"clsDetallePedido.h"
+	"cargarCadena.h"
+	"clsProducto.h"
+	"clsPedido.h"
+	"verificaciones.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clscliente.cpp
+	<iostream>
+	<cstdio>
+	<cstring>
+	"clsCliente.h"
+	"clsDireccion.h"
+	"cargarCadena.h"
+	"clsFecha.h"
+	"verificaciones.h"
+	"ArchivoClientes.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsdireccion.cpp
+	<iostream>
+	<cstring>
+	"clsDireccion.h"
+	"cargarCadena.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsfecha.cpp
+	<iostream>
+	"clsFecha.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clspedido.cpp
+	<iostream>
+	"clsPedido.h"
+	"clsFecha.h"
+	"clsCliente.h"
+	"clsDetallePedido.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsproducto.cpp
+	<iostream>
+	<cstring>
+	"clsProducto.h"
+	"cargarCadena.h"
+	"verificaciones.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\main.cpp
+	<iostream>
+	"clsCliente.h"
+	"cargarCadena.h"
+	<locale.h>
+	<cstdio>
+	"clsProducto.h"
+	"Submenus.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\submenus.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+	"clsDetallePedido.h"
+	"Submenus.h"
+	"cargarCadena.h"
+	"clsPedido.h"
+	"ArchivoClases.h"
+	"ArchivoClientes.h"
+
+1765236859 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\verificaciones.cpp
+	<iostream>
+	<cstring>
+	<cstdlib>
+	"verificaciones.h"
+	"clsCliente.h"
+	"clsProducto.h"
+
+1765240000 source:c:\users\pc\downloads\8-12 casacomilona\27-11-2025 casacomidas\progravfinal\clsdetallepedido.cpp
+	<iostream>
+	"clsDetallePedido.h"
+	"clsCliente.h"
+	"clsPedido.h"
+	"clsProducto.h"
+	"verificaciones.h"
+	"cargarCadena.h"
+	"ArchivoPedido.h"
+	"Submenus.h"
+
